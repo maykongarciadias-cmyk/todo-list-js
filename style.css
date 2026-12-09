@@ -1,0 +1,41 @@
+.minha-versao {
+    width: 230px;
+    margin: 0 auto;
+}
+
+.topo-adicionar {
+    display: flex;
+    gap: 6px;
+}
+
+.minha-versao .input1 {
+    flex: 1;
+    min-width: 0;
+    height: 35px;
+    padding: 0 8px;
+    box-sizing: border-box;
+}
+
+.minha-versao button {
+    background-color: orange;
+    border: none;
+    width: 40px;
+    height: 35px;
+    cursor: pointer;
+}
+
+.minha-versao ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.minha-versao li {
+    background-color: #ffffff;
+    width: 230px;
+    padding: 6px 8px;
+    box-sizing: border-box;
+}
+
+.minha-versao li:nth-child(odd) {
+    background-color: #f0f0f0;
+}
